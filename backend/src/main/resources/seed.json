@@ -1,0 +1,434 @@
+{
+  "students": [
+    {
+      "id": "s1",
+      "name": "Aarav Sharma",
+      "usn": "U25E01CS101",
+      "email": "aarav.sharma@campus.edu",
+      "department": "CSE",
+      "year": 2,
+      "status": "Active"
+    },
+    {
+      "id": "s2",
+      "name": "Ananya Rao",
+      "usn": "U25E01CS104",
+      "email": "ananya.rao@campus.edu",
+      "department": "CSE",
+      "year": 2,
+      "status": "Active"
+    },
+    {
+      "id": "s3",
+      "name": "Rohan Gowda",
+      "usn": "U24E01IS047",
+      "email": "rohan.gowda@campus.edu",
+      "department": "ISE",
+      "year": 3,
+      "status": "Active"
+    },
+    {
+      "id": "s4",
+      "name": "Sneha Patil",
+      "usn": "U23E01EC022",
+      "email": "sneha.patil@campus.edu",
+      "department": "ECE",
+      "year": 4,
+      "status": "Active"
+    },
+    {
+      "id": "s5",
+      "name": "Vikram Reddy",
+      "usn": "U24E01ME063",
+      "email": "vikram.reddy@campus.edu",
+      "department": "ME",
+      "year": 3,
+      "status": "On leave"
+    },
+    {
+      "id": "s6",
+      "name": "Meghana K",
+      "usn": "U25E01AI015",
+      "email": "meghana.k@campus.edu",
+      "department": "AIML",
+      "year": 2,
+      "status": "Active"
+    },
+    {
+      "id": "s7",
+      "name": "Karthik Nayak",
+      "usn": "U22E01CE031",
+      "email": "karthik.nayak@campus.edu",
+      "department": "CE",
+      "year": 4,
+      "status": "Active"
+    },
+    {
+      "id": "s8",
+      "name": "Divya Hegde",
+      "usn": "U26E01CS008",
+      "email": "divya.hegde@campus.edu",
+      "department": "CSE",
+      "year": 1,
+      "status": "Active"
+    },
+    {
+      "id": "s9",
+      "name": "Imran Khan",
+      "usn": "U24E01CS089",
+      "email": "imran.khan@campus.edu",
+      "department": "CSE",
+      "year": 3,
+      "status": "Active"
+    },
+    {
+      "id": "s10",
+      "name": "Pooja Shetty",
+      "usn": "U21E01IS012",
+      "email": "pooja.shetty@campus.edu",
+      "department": "ISE",
+      "year": 4,
+      "status": "Alumni"
+    },
+    {
+      "id": "s11",
+      "name": "Arjun Bhat",
+      "usn": "U26E01AI027",
+      "email": "arjun.bhat@campus.edu",
+      "department": "AIML",
+      "year": 1,
+      "status": "Active"
+    },
+    {
+      "id": "s12",
+      "name": "Nandini S",
+      "usn": "U25E01EC056",
+      "email": "nandini.s@campus.edu",
+      "department": "ECE",
+      "year": 2,
+      "status": "Active"
+    }
+  ],
+  "faculty": [
+    {
+      "id": "f1",
+      "name": "Dr. Meera Kulkarni",
+      "email": "meera.k@campus.edu",
+      "department": "CSE",
+      "designation": "Professor",
+      "status": "Active"
+    },
+    {
+      "id": "f2",
+      "name": "Prof. Suresh Naik",
+      "email": "suresh.naik@campus.edu",
+      "department": "CSE",
+      "designation": "Assistant Professor",
+      "status": "Active"
+    },
+    {
+      "id": "f3",
+      "name": "Dr. Anitha Rao",
+      "email": "anitha.rao@campus.edu",
+      "department": "ISE",
+      "designation": "Associate Professor",
+      "status": "Active"
+    },
+    {
+      "id": "f4",
+      "name": "Prof. Rajesh Kumar",
+      "email": "rajesh.kumar@campus.edu",
+      "department": "ECE",
+      "designation": "Assistant Professor",
+      "status": "Active"
+    },
+    {
+      "id": "f5",
+      "name": "Dr. Farah Siddiqui",
+      "email": "farah.s@campus.edu",
+      "department": "AIML",
+      "designation": "Professor",
+      "status": "Active"
+    },
+    {
+      "id": "f6",
+      "name": "Prof. Girish Hiremath",
+      "email": "girish.h@campus.edu",
+      "department": "ME",
+      "designation": "Associate Professor",
+      "status": "On leave"
+    },
+    {
+      "id": "f7",
+      "name": "Dr. Lakshmi Prasad",
+      "email": "lakshmi.p@campus.edu",
+      "department": "CE",
+      "designation": "Professor",
+      "status": "Active"
+    },
+    {
+      "id": "f8",
+      "name": "Prof. Harish M",
+      "email": "harish.m@campus.edu",
+      "department": "CSE",
+      "designation": "Lecturer",
+      "status": "Active"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "code": "CS201",
+      "title": "Data Structures & Algorithms",
+      "department": "CSE",
+      "credits": 4,
+      "semester": 3,
+      "seats": 70,
+      "enrolled": 64,
+      "facultyId": "f1"
+    },
+    {
+      "id": "c2",
+      "code": "CS204",
+      "title": "Computer Networks",
+      "department": "CSE",
+      "credits": 3,
+      "semester": 4,
+      "seats": 60,
+      "enrolled": 52,
+      "facultyId": "f2"
+    },
+    {
+      "id": "c3",
+      "code": "IS210",
+      "title": "Database Management Systems",
+      "department": "ISE",
+      "credits": 4,
+      "semester": 4,
+      "seats": 60,
+      "enrolled": 58,
+      "facultyId": "f3"
+    },
+    {
+      "id": "c4",
+      "code": "MA101",
+      "title": "Engineering Mathematics",
+      "department": "CSE",
+      "credits": 4,
+      "semester": 1,
+      "seats": 120,
+      "enrolled": 112,
+      "facultyId": "f8"
+    },
+    {
+      "id": "c5",
+      "code": "PH102",
+      "title": "Engineering Physics",
+      "department": "ECE",
+      "credits": 3,
+      "semester": 1,
+      "seats": 120,
+      "enrolled": 98,
+      "facultyId": "f4"
+    },
+    {
+      "id": "c6",
+      "code": "EC230",
+      "title": "Digital Electronics",
+      "department": "ECE",
+      "credits": 3,
+      "semester": 3,
+      "seats": 60,
+      "enrolled": 47,
+      "facultyId": "f4"
+    },
+    {
+      "id": "c7",
+      "code": "AI310",
+      "title": "Machine Learning",
+      "department": "AIML",
+      "credits": 4,
+      "semester": 5,
+      "seats": 50,
+      "enrolled": 49,
+      "facultyId": "f5"
+    },
+    {
+      "id": "c8",
+      "code": "CE120",
+      "title": "Structural Analysis",
+      "department": "CE",
+      "credits": 3,
+      "semester": 3,
+      "seats": 40,
+      "enrolled": 31,
+      "facultyId": "f7"
+    }
+  ],
+  "resources": [
+    {
+      "id": "r1",
+      "name": "Room 101",
+      "type": "Classroom",
+      "building": "Block A",
+      "capacity": 60,
+      "status": "Available"
+    },
+    {
+      "id": "r2",
+      "name": "Room 102",
+      "type": "Classroom",
+      "building": "Block A",
+      "capacity": 60,
+      "status": "Available"
+    },
+    {
+      "id": "r3",
+      "name": "Room 204",
+      "type": "Classroom",
+      "building": "Block B",
+      "capacity": 70,
+      "status": "Available"
+    },
+    {
+      "id": "r4",
+      "name": "Room 305",
+      "type": "Classroom",
+      "building": "Block C",
+      "capacity": 50,
+      "status": "Maintenance"
+    },
+    {
+      "id": "r5",
+      "name": "Networks Lab",
+      "type": "Lab",
+      "building": "Block B",
+      "capacity": 40,
+      "status": "Available"
+    },
+    {
+      "id": "r6",
+      "name": "AI & ML Lab",
+      "type": "Lab",
+      "building": "Block C",
+      "capacity": 40,
+      "status": "Available"
+    },
+    {
+      "id": "r7",
+      "name": "Physics Lab",
+      "type": "Lab",
+      "building": "Block A",
+      "capacity": 30,
+      "status": "Available"
+    },
+    {
+      "id": "r8",
+      "name": "Seminar Hall",
+      "type": "Seminar Hall",
+      "building": "Main Building",
+      "capacity": 120,
+      "status": "Available"
+    },
+    {
+      "id": "r9",
+      "name": "Main Auditorium",
+      "type": "Auditorium",
+      "building": "Main Building",
+      "capacity": 500,
+      "status": "Available"
+    },
+    {
+      "id": "r10",
+      "name": "Discussion Room",
+      "type": "Meeting Room",
+      "building": "Library",
+      "capacity": 12,
+      "status": "Available"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Inter-college Hackathon",
+      "category": "Technical",
+      "date": "2026-11-06",
+      "venue": "AI & ML Lab",
+      "organizer": "CSE Department",
+      "status": "Completed"
+    },
+    {
+      "id": "a2",
+      "title": "Guest Lecture: Cloud Architecture",
+      "category": "Academic",
+      "date": "2026-11-09",
+      "venue": "Seminar Hall",
+      "organizer": "ISE Department",
+      "status": "Completed"
+    },
+    {
+      "id": "a3",
+      "title": "Blood Donation Camp",
+      "category": "Community",
+      "date": "2026-11-11",
+      "venue": "Main Building",
+      "organizer": "NSS Unit",
+      "status": "Completed"
+    },
+    {
+      "id": "a4",
+      "title": "Placement Training Week",
+      "category": "Career",
+      "date": "2026-11-12",
+      "venue": "Main Auditorium",
+      "organizer": "Training & Placement Cell",
+      "status": "Ongoing"
+    },
+    {
+      "id": "a5",
+      "title": "Git & Open Source Workshop",
+      "category": "Workshop",
+      "date": "2026-11-14",
+      "venue": "Networks Lab",
+      "organizer": "Coding Club",
+      "status": "Upcoming"
+    },
+    {
+      "id": "a6",
+      "title": "Annual Sports Meet",
+      "category": "Sports",
+      "date": "2026-11-17",
+      "venue": "Sports Ground",
+      "organizer": "Physical Education",
+      "status": "Upcoming"
+    },
+    {
+      "id": "a7",
+      "title": "Alumni Meet 2026",
+      "category": "Community",
+      "date": "2026-11-21",
+      "venue": "Main Auditorium",
+      "organizer": "Alumni Association",
+      "status": "Upcoming"
+    },
+    {
+      "id": "a8",
+      "title": "Cultural Fest Rehearsals",
+      "category": "Cultural",
+      "date": "2026-11-24",
+      "venue": "Seminar Hall",
+      "organizer": "Cultural Committee",
+      "status": "Upcoming"
+    },
+    {
+      "id": "a9",
+      "title": "Tech Talk: Edge AI",
+      "category": "Technical",
+      "date": "2026-11-28",
+      "venue": "Seminar Hall",
+      "organizer": "AIML Department",
+      "status": "Upcoming"
+    }
+  ],
+  "bookings": []
+}
